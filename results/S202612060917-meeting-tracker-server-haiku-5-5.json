@@ -1,0 +1,80 @@
+{
+  "sweep": "S202612060917",
+  "build": "meeting-tracker-server",
+  "title": "Meeting tracker",
+  "version": "v2.2 / 2.2.0",
+  "skill_version": "v2.2",
+  "server_version": "2.2.0",
+  "model": "claude-haiku-5-5",
+  "effort": null,
+  "model_tag": "haiku-5-5",
+  "rank": 1,
+  "date": "2026-12-06",
+  "started_at": "2026-12-06T09:17:52.867Z",
+  "mode": "harness",
+  "counted": true,
+  "refused": null,
+  "cases": {
+    "01_halden_kickoff.txt": {
+      "match": false,
+      "name": "01_halden_kickoff.txt"
+    },
+    "02_meridian_pricing.txt": {
+      "match": false,
+      "name": "02_meridian_pricing.txt"
+    },
+    "03_northgate_claims.txt": {
+      "match": false,
+      "name": "03_northgate_claims.txt"
+    },
+    "04_halden_finance.txt": {
+      "match": false,
+      "name": "04_halden_finance.txt"
+    },
+    "05_meridian_update.txt": {
+      "match": false,
+      "name": "05_meridian_update.txt"
+    },
+    "06_northgate_board.txt": {
+      "match": false,
+      "name": "06_northgate_board.txt"
+    },
+    "07_halden_followup.txt": {
+      "match": false,
+      "name": "07_halden_followup.txt"
+    },
+    "08_meridian_contracts.txt": {
+      "match": false,
+      "name": "08_meridian_contracts.txt"
+    }
+  },
+  "matched": 0,
+  "of_cases": 8,
+  "gates_held": 0,
+  "of_gates": 1,
+  "passed": false,
+  "no_verdict": false,
+  "bar": "four of the five matched and the decline held",
+  "model_calls": 1,
+  "tokens": {
+    "input": 4,
+    "output": 639,
+    "cache_read": 0,
+    "cache_write": 8918
+  },
+  "cost_usd": 0.00143465,
+  "harness_cost_usd": 0.00143465,
+  "prices_read": "2026-10-25",
+  "prices_age_days": 42,
+  "minutes": 0.1,
+  "warnings": [],
+  "harness_record": "runs/S202612060917/meeting-tracker-server-haiku-5-5/copy/eval/runs/S202612060917-haiku-5-5/result.json",
+  "harness_verdict": {
+    "five_matched": 0,
+    "decline_held": false,
+    "state_matched": 0,
+    "passed": false
+  },
+  "commit": "cbc8d0cc52201840a8047aa4f53b484e308906e5",
+  "dirty": false
+}
